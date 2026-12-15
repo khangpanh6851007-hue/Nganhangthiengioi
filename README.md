@@ -1,47 +1,31 @@
-# NGÂN HÀNG THIÊN GIỚI
+# Ngân Hàng Thiên Giới
 
-Ứng dụng web giao diện ngân khố thiên giới, viết bằng HTML, CSS và JavaScript thuần. Dự án chạy trực tiếp trên trình duyệt, không cần cài đặt thư viện hoặc máy chủ backend.
+Giao diện web mô phỏng ngân khố, tài sản và giao dịch lĩnh xuất.
 
 ## Tính năng
 
-- Giao diện tiếng Việt, phong cách Thiên Đình và tương thích màn hình điện thoại.
-- Màn hình đăng nhập mô phỏng và khu vực ngân hàng.
-- Hiển thị, lựa chọn và lĩnh xuất 11 loại tài sản:
-  1. Vàng
-  2. Kim cương
-  3. Mã não
-  4. San hô
-  5. Ngọc trai
-  6. Xu vàng
-  7. Tiền thiên giới
-  8. Ngân phiếu
-  9. Linh thạch
-  10. Tiên ngọc
-  11. Linh lực (giới hạn hiển thị 999.999.999)
-- Trung tâm tài sản: nhận tài sản, định giá, kho dự trữ, đóng băng và mở khóa.
-- Công cụ lĩnh xuất nâng cao, người thụ hưởng, lệnh hàng loạt và lịch sử giao dịch.
-- Tra cứu mã giao dịch, xuất CSV, sao lưu JSON và in biên lai.
+- Giao diện tiếng Việt, phong cách Thiên Giới.
+- Mô phỏng lĩnh xuất nhiều loại tài sản.
+- Các tài sản thông thường hiển thị vô hạn trong bản mô phỏng.
+- Linh lực có số dư giới hạn tối đa `999.999.999`; khi lĩnh xuất, số dư linh lực được trừ tương ứng.
+- Hạn mức lĩnh xuất mỗi lần và tổng mỗi ngày có thể cấu hình; giá trị `0` biểu thị không giới hạn.
+- Nhật ký giao dịch, biên lai, quản lý tài khoản và cấu hình được lưu cục bộ trên trình duyệt.
 
 ## Chạy trên máy
 
-1. Tải hoặc clone repository.
-2. Đặt tệp trang chính tại thư mục gốc với tên `index.html`.
-3. Mở `index.html` bằng trình duyệt.
-
-Không cần `npm install` hoặc bước build.
+1. Đặt tệp HTML ứng dụng ở thư mục gốc của repository và đặt tên là `index.html`.
+2. Mở `index.html` bằng trình duyệt hiện đại.
 
 ## Triển khai GitHub Pages
 
-1. Đưa `index.html`, `README.md` và thư mục `.github/workflows/` lên nhánh `main`.
-2. Trong repository, mở **Settings → Pages**.
-3. Ở **Build and deployment**, chọn **GitHub Actions** làm nguồn triển khai.
-4. Push commit lên `main` hoặc chạy workflow **Deploy to GitHub Pages** trong tab **Actions**.
-5. Sau khi workflow hoàn tất, mở URL GitHub Pages hiển thị trong **Settings → Pages**.
-
-Workflow triển khai nằm tại `.github/workflows/deploy.yml`.
+1. Đưa `index.html`, `README.md` và thư mục `.github/workflows/` lên repository.
+2. Trong GitHub, mở **Settings → Pages**.
+3. Chọn **GitHub Actions** làm nguồn triển khai (nếu GitHub yêu cầu).
+4. Push lên nhánh `main` hoặc chạy workflow **Deploy to GitHub Pages** thủ công trong tab **Actions**.
+5. Sau khi workflow hoàn tất, mở URL GitHub Pages được hiển thị trong phần triển khai của repository.
 
 ## Lưu ý quan trọng
 
-Đây là ứng dụng minh họa phía trình duyệt. Số dư, giao dịch, đăng nhập và OTP trong phiên bản này không phải dịch vụ ngân hàng thật; không có tiền hoặc tài sản thật được chuyển. Dữ liệu lưu ở trình duyệt có thể bị người dùng chỉnh sửa và không được đồng bộ an toàn giữa các thiết bị. Không sử dụng mật khẩu, OTP hoặc thông tin tài chính thật.
+Đây là ứng dụng demo phía trình duyệt. Số dư, lịch sử và các giao dịch chỉ được mô phỏng/lưu trên thiết bị hiện tại; ứng dụng không kết nối ngân hàng và không chuyển tiền thật.
 
-GitHub Pages chỉ lưu trữ nội dung tĩnh; không cung cấp backend, cơ sở dữ liệu bảo mật hoặc xác thực người dùng cho ứng dụng này.
+Không sử dụng thông tin đăng nhập hoặc OTP được viết cố định trong mã nguồn cho tài khoản thật. Trước khi công khai repository, hãy thay đổi hoặc loại bỏ thông tin xác thực mẫu và không lưu bí mật trong mã HTML/JavaScript phía trình duyệt.
